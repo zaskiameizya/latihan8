@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: "Roboto", sans-serif;
+        }
+        #container {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: white;
+            border: 1px solid grey;
+            border-bottom: 5px solid blue;
+            border-radius: 20px;
+            padding: 40px;
+            gap: 60px;
+            width: 90%;
+            margin: 0 auto;
+        }
+        .atas {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .notif button {
+            background-color: #d5f5dd;
+            border: 1px solid lime;
+            font-size: 0.9rem;
+            color: #1e824c;
+            border-radius: 10px;
+            width: 7rem;
+            height: 2.5rem;
+            font-weight: 600;
+        }
+        .tengah {
+            display: flex;
+            flex-direction: column;
+        }
+        .bawah {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 40%;
+            align-self: center;
+        }
+        .logo {
+            display: flex;
+            justify-content: center;
+            width: 20%;
+            height: 20%;
+            align-self: center;
+        }
+        .teks {
+            text-align: center;
+            align-self: center;
+        }
+        .teks h2 {
+            font-weight: 400;
+            font-size: 1.5rem;
+            margin-top: -10px;
+        }
+        .trafficUp, .newFans, .donated {
+            border: 2px dashed rgb(108, 108, 108);
+            border-radius: 10px;
+            width: 20%;
+            align-items: center;
+            padding-left: 25px;
+            margin-bottom: 10%;
+        }
+        .bawah h1 {
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        .bawah h3 {
+            font-size: 1rem;
+            font-weight: 400;
+            margin-top: -10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="atas">
+            <div class="notif">
+                <button>Completed</button>
+            </div>
+            <div class="burgerMenu">
+                <img src="dots.png" alt="" width="20">
+            </div>
+        </div>
+        <div class="tengah">
+            <div class="logo">
+                <img src="logo.png" alt="" width="150">
+            </div>
+            <div class="teks">
+                <h1>Urban Dreams</h1>
+                <h2>Live Gaming Spectable Unveiled</h2>
+            </div>
+        </div>
+        <div class="bawah">
+            <div class="trafficUp">
+                <h1>50.7%</h1>
+                <h3>Traffic Up</h3>
+            </div>
+            <div class="newFans">
+                <h1>20.1k</h1>
+                <h3>New Fans</h3>
+            </div>
+            <div class="donated">
+                <h1>$100k</h1>
+                <h3>Donated</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
